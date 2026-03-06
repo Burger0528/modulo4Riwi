@@ -1,0 +1,13 @@
+{
+  "name": "streamhub-mongodb",
+  "version": "1.0.0",
+  "description": "StreamHub – Script MongoDB modular por capas",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "mongodb": "^6.13.0"
+  }
+}
